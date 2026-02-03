@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <g fill="white" stroke="black" stroke-width="4">
+
+    <circle cx="200" cy="200" r="180"/>
+    <circle cx="200" cy="200" r="140"/>
+    <circle cx="200" cy="200" r="100"/>
+    <circle cx="200" cy="200" r="60"/>
+
+    <!-- Petal loops -->
+    <path d="M200 20 Q260 120 200 180 Q140 120 200 20 Z"/>
+    <path d="M380 200 Q280 260 220 200 Q280 140 380 200 Z"/>
+    <path d="M200 380 Q260 280 200 220 Q140 280 200 380 Z"/>
+    <path d="M20 200 Q120 260 180 200 Q120 140 20 200 Z"/>
+
+  </g>
+</svg>

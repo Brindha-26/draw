@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 500">
+  <path d="
+    M150 20
+    C60 120 40 260 120 400
+    C140 440 160 440 180 400
+    C260 260 240 120 150 20
+    Z"
+    fill="white"
+    stroke="black"
+    stroke-width="5"
+    stroke-linejoin="round"/>
+
+  <!-- Leaf veins -->
+  <path d="M150 30 L150 430" stroke="black" stroke-width="2"/>
+  <path d="M150 120 C110 150 90 190 80 230" stroke="black" stroke-width="1.5"/>
+  <path d="M150 160 C190 190 210 230 220 270" stroke="black" stroke-width="1.5"/>
+</svg>

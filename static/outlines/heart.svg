@@ -1,0 +1,12 @@
+<svg width="400" height="300" viewBox="0 0 400 300"
+     xmlns="http://www.w3.org/2000/svg">
+
+<path onclick="colorPart(this)"
+      d="M200 150
+         C100 50, 50 200, 200 250
+         C350 200, 300 50, 200 150"
+      fill="white"
+      stroke="black"
+      stroke-width="3"/>
+
+</svg>

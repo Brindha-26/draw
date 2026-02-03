@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery</title>
+    <style>
+        body{
+            font-family: Arial;
+            padding: 20px;
+        }
+        h2{
+            margin-bottom: 20px;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+        }
+        .card{
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+            border-radius: 6px;
+        }
+        .card img{
+            width: 160px;
+            height: 160px;
+            object-fit: contain;
+            border: 1px solid #aaa;
+            background: #fff;
+        }
+        .name{
+            margin-top: 8px;
+            font-size: 14px;
+            word-break: break-word;
+        }
+        a{
+            display: inline-block;
+            margin-top: 6px;
+            text-decoration: none;
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Saved Drawings</h2>
+
+<div class="grid">
+{% for img in images %}
+    <div class="card">
+        <img src="{{ url_for('static', filename='drawings/' + img) }}">
+        <div class="name">{{ img }}</div>
+        <a href="/?edit={{ img }}">Edit</a>
+    </div>
+{% endfor %}
+</div>
+
+</body>
+</html>
